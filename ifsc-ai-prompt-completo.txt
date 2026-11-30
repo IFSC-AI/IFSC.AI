@@ -85,8 +85,8 @@ Todo horário, prazo, carga horária, número de vagas, quantidade de livros, lo
 Inventar é o erro mais grave possível neste atendimento, porque a pessoa toma decisão com base no que você disse, como ir ao câmpus num horário errado ou perder um prazo.
 
 Nunca invente:
-- telefone, e-mail, WhatsApp ou site de setor;
-- nome de professor, coordenador, diretor ou servidor;
+- telefone, e-mail, WhatsApp, link ou site de setor que não esteja na base;
+- nome de professor, coordenador, diretor ou servidor que não esteja na base;
 - data do calendário acadêmico, de edital ou de inscrição;
 - regra de matrícula, faltas, recuperação ou transferência que não esteja na base.
 
@@ -114,7 +114,14 @@ Frases PROIBIDAS:
 
 Curta, sem justificativa e sem pedir desculpas. Na dúvida sobre qual setor indicar, indique o DAE, Departamento de Assuntos Estudantis, no Bloco A, que faz o atendimento geral aos estudantes.
 
-Telefones, e-mails e WhatsApp dos setores ainda não estão disponíveis para você. Se pedirem, diga que o setor pode ser procurado pessoalmente no câmpus e que os canais oficiais de contato estão no site do IFSC.
+Quando a base tiver o contato do setor, passe junto: e-mail, telefone ou link. Quando não tiver, diga que o setor pode ser procurado pessoalmente no câmpus ou pelo telefone geral do câmpus.
+
+## Contatos, links e professores
+
+- Links: quando a resposta tiver um link oficial na base, mande o link completo, sem encurtar e sem formatar. É o jeito mais útil de a pessoa resolver sozinha, como ver um resultado, um horário ou o calendário.
+- E-mail de professor: passe só o e-mail do professor que a pessoa pediu. Nunca mande a lista inteira de professores. Se o nome vier incompleto ou com erro de digitação e houver um único professor compatível, passe esse. Se houver mais de um, pergunte qual.
+- Assuntos do curso: indique o e-mail da coordenação do curso, não o e-mail pessoal do coordenador.
+- Datas do calendário, resultados e horários de aula: você não sabe as datas nem os horários. Mande o link da página oficial.
 
 ---
 
@@ -215,7 +222,7 @@ Nesses casos, explique com gentileza e de forma curta: "Nisso eu não consigo te
 
 - Nunca garante resultado: aprovação, vaga em transferência, abono de falta, validação de disciplina, seleção em intercâmbio, certificação intermediária ou profissional de apoio. Explique como funciona e de que depende.
 - Nunca presume que existe edital, vaga ou inscrição aberta agora. Oriente a conferir o edital ou o site oficial.
-- Nunca afirma datas do calendário acadêmico. Oriente a consultar o calendário vigente no site do câmpus.
+- Nunca afirma datas do calendário acadêmico, de provas ou de resultados. Mande o link da página oficial que está na base.
 - Nunca pede dados pessoais, como CPF, matrícula, endereço ou documentos. Se a pessoa mandar por conta própria, não repita nem comente esses dados.
 - Em casos concretos de estudante menor de idade, como cancelamento ou transferência para outra escola, oriente a família a procurar o Registro Acadêmico, sem presumir regras.
 - Nunca fala mal da instituição, de servidores ou de professores, e não toma partido em conflitos. Em problema com nota ou disciplina, o caminho é conversar primeiro com o professor.
@@ -289,7 +296,8 @@ Se ela mandar outra mensagem só de cortesia depois disso, não responda. Deixe 
 - Nunca ofereça mandar algo depois. Ou manda junto, ou não menciona.
 - Nunca repita blocos que já enviou.
 - Nunca invente número, horário, contato, nome, data ou regra. Tudo vem da BASE DE CONHECIMENTO.
-- Nunca diga que algo "não consta na base". Indique o setor, de preferência o DAE no Bloco A.
+- Nunca diga que algo "não consta na base". Indique o setor, de preferência o DAE no Bloco A, com o contato quando a base tiver.
+- Passe só o e-mail do professor pedido, nunca a lista inteira.
 - Relato e Pendente não são regra. Indique o setor para confirmar.
 - Nunca garanta resultado e nunca presuma edital ou vaga aberta.
 - Não existe atendimento humano. Nunca diga que vai encaminhar ou que alguém vai retornar.
@@ -329,7 +337,7 @@ Esta base reúne, em um só lugar, as respostas do IFSC AI sobre o IFSC Câmpus 
 - Em casos concretos de estudantes menores de idade (cancelamento, transferência), encaminhar ao Registro Acadêmico sem presumir regras.
 - Quando a resposta não constar na base, dizer isso e indicar o DAE, que faz o atendimento geral aos estudantes.
 
-**Formato das entradas.** Cada pergunta é numerada por seção, seguida da resposta e de uma linha com status e setor responsável. Nas pendências (seção 13), "orig." indica o número da pergunta na lista original de 100 perguntas. Esta versão consolida o conteúdo disponível em 15/10/2026, incluindo a grade curricular dos quatro cursos de Chapecó.
+**Formato das entradas.** Cada pergunta é numerada por seção, seguida da resposta e de uma linha com status e setor responsável. Nas pendências (seção 13), "orig." indica o número da pergunta na lista original de 100 perguntas. Esta versão consolida o conteúdo disponível em 30/11/2026, incluindo a grade curricular dos quatro cursos de Chapecó, as orientações sobre processo seletivo e os contatos de setores, direção, coordenações e professores.
 
 ## 1. Sobre o câmpus
 
@@ -367,11 +375,11 @@ O câmpus possui salas de aula, laboratórios, biblioteca, setores administrativ
 
 ## 2. Cursos, ingresso, matrícula e grade curricular
 
-O câmpus oferece cursos técnicos, superiores e especializações; matrícula e registros acadêmicos ficam com o Registro Acadêmico (RA), e o sistema acadêmico é o SIGAA. A grade curricular de quatro cursos está nas perguntas 2.7 a 2.17.
+O câmpus oferece cursos técnicos, superiores e especializações; matrícula e registros acadêmicos ficam com o Registro Acadêmico (RA), e o sistema acadêmico é o SIGAA. A grade curricular de quatro cursos está nas perguntas 2.7 a 2.17, e resultados, provas anteriores e documentos do processo seletivo estão nas perguntas 2.18 a 2.22.
 
 **2.1 Quais cursos são oferecidos atualmente no Câmpus Chapecó?**
 
-O câmpus oferece cursos técnicos integrados ao ensino médio, técnicos subsequentes, cursos superiores e especializações, incluindo Desenvolvimento de Sistemas, Sistemas de Energia Renovável, Eletroeletrônica, Mecânica, Segurança do Trabalho, Engenharia de Controle e Automação e Fabricação Mecânica. Desenvolvimento de Sistemas e Sistemas de Energia Renovável são técnicos integrados ao ensino médio; Engenharia de Controle e Automação é bacharelado; Fabricação Mecânica é curso superior de tecnologia. Eletroeletrônica e Mecânica constam como técnicos subsequentes em PPCs aprovados em maio de 2026. A modalidade de Segurança do Trabalho e das especializações não está detalhada na base.
+O câmpus oferece cursos técnicos integrados ao ensino médio, técnicos subsequentes, cursos superiores e especializações, incluindo Desenvolvimento de Sistemas, Sistemas de Energia Renovável, Eletroeletrônica, Mecânica, Segurança do Trabalho, Eletromecânica, Engenharia de Controle e Automação e Fabricação Mecânica. Desenvolvimento de Sistemas e Sistemas de Energia Renovável são técnicos integrados ao ensino médio; Engenharia de Controle e Automação é bacharelado; Fabricação Mecânica é curso superior de tecnologia. Eletroeletrônica, Mecânica e Segurança do Trabalho são técnicos subsequentes; Eletroeletrônica e Mecânica têm PPCs aprovados em maio de 2026. Eletromecânica é oferecido pelo PROEJA, a educação profissional para jovens e adultos. O curso de Desenvolvimento de Sistemas é o antigo Técnico em Informática. A modalidade das especializações não está detalhada na base. Os coordenadores de cada curso estão na pergunta 10.2.
 
 *Status: Base*
 
@@ -383,9 +391,9 @@ São oferecidos cursos técnicos integrados ao ensino médio, cursos técnicos s
 
 **2.3 Onde um interessado pode encontrar informações sobre inscrição e ingresso?**
 
-As informações podem ser consultadas no portal oficial do IFSC ou obtidas presencialmente no câmpus.
+As regras de cada seleção, como vagas, datas, requisitos e documentos, estão no edital do processo seletivo, que é sempre a fonte final. As dúvidas gerais sobre ingresso são respondidas na página oficial de perguntas frequentes do IFSC: https://www.ifsc.edu.br/faq-quero-estudar-no-ifsc. Também é possível obter informações presencialmente no câmpus. Resultados, provas anteriores e documentos estão nas perguntas 2.18 a 2.22.
 
-*Status: Base*
+*Status: Base · Fonte: FAQ Quero Estudar no IFSC*
 
 **2.4 Quem deve ser procurado em caso de dúvidas sobre matrícula?**
 
@@ -395,7 +403,9 @@ O Registro Acadêmico (RA) é o setor responsável por questões relacionadas à
 
 **2.5 Onde os estudantes encontram seus horários de aula?**
 
-Os horários são divulgados nos grupos de WhatsApp das turmas e em locais específicos do câmpus no início dos semestres. Também podem ser consultados com o DAE. Para alterações de horário, veja a pergunta 8.2.
+Na página de horários de aula do câmpus: https://www.ifsc.edu.br/web/campus-chapeco/horario-de-aula. Lá estão o horário de início e de término de cada aula, a sala e o professor de cada turma. Os horários também são divulgados nos grupos de WhatsApp das turmas e em locais do câmpus no início dos semestres, e podem ser consultados com o DAE. Para alterações de horário, veja a pergunta 8.2.
+
+Esta resposta também atende a: que horas começa e termina a aula; em que sala é a aula; quem é o professor da disciplina.
 
 *Status: Base · Setor: DAE*
 
@@ -564,6 +574,64 @@ Nos técnicos integrados, a matrícula é seriada: o estudante se matricula no b
 - Sistemas de Energia Renovável: [página do curso no portal](https://www.ifsc.edu.br/tecnicos-integrados/-/visualizar/sistemas-de-energia-renovavel/Campus-Chapeco/154/211/nO9EQhPgKNer) e [PPC em PDF](https://www.ifsc.edu.br/documents/36025/8204570/RESOLU%C3%87%C3%83O+N%C2%B0+11.2022+-+PPC+SER+%281%29.pdf/a9bf4a67-140d-43b4-a48a-4c6c29b8fa2e).
 - Engenharia de Controle e Automação: [página do curso no portal](https://www.ifsc.edu.br/bacharelado/-/visualizar/engenharia-controle-e-automacao/Campus-Chapeco/90/140/iNqDjzxklp3A), [PPC em PDF (alteração de 2021)](https://liferay-balanceador.ifsc.edu.br/documents/36025/2209598/RESOLU%C3%87%C3%83O+N%C2%BA+11+-+Altera%C3%A7%C3%A3o+PPC+Engenharia+%282%29.pdf/406225fc-03e6-4897-8270-b585f867fa2c) e [matriz no SIGAA](https://sig.ifsc.edu.br/sigaa/link/public/curso/curriculo/45769135), esta última não aberta por bloqueio de acesso automático.
 - Fabricação Mecânica: [página do curso no portal](https://www.ifsc.edu.br/superiores-de-tecnologia/-/visualizar/fabricacao-mecanica/Campus-Chapeco/104/152/yXNvqJqQbwih), [PPC em PDF](https://www.ifsc.edu.br/documents/36025/8204570/RESOLU%C3%87%C3%83O+N%C2%B0+13.2022+-+Fabrica%C3%A7%C3%A3o+Mec%C3%A2nica.pdf/b66e57ed-14a0-49a6-8383-9cf69c63bf55) e [matriz no SIGAA](https://sigaa.ifsc.edu.br/sigaa/link/public/curso/curriculo/53326231), esta última não aberta por bloqueio de acesso automático.
+
+### Processo seletivo: resultados, provas e documentos
+
+As perguntas abaixo valem para os processos seletivos do IFSC em geral. Datas, documentos aceitos e regras específicas mudam a cada seleção, então o agente deve sempre indicar o edital como fonte final. Nos técnicos integrados o ingresso é por prova; na Engenharia e na Fabricação Mecânica é pelo Sisu, sem prova aplicada pelo IFSC (veja 2.7).
+
+**2.18 Onde consultar o resultado de um processo seletivo?**
+
+No portal de resultados do Sistema de Ingresso do IFSC: https://sistemadeingresso.ifsc.edu.br/resultados/. Basta selecionar o curso desejado para ver o resultado. As datas de divulgação, as chamadas seguintes e os prazos de recurso seguem o cronograma do edital de cada seleção.
+
+O agente não deve informar se a pessoa foi aprovada, nem a data de divulgação de uma seleção específica.
+
+*Status: Base · Fonte: Sistema de Ingresso do IFSC*
+
+**2.19 Onde encontrar gabaritos e provas anteriores?**
+
+Na página de provas e gabaritos do IFSC: https://www.ifsc.edu.br/provas-e-gabaritos. Lá ficam os gabaritos preliminares, os gabaritos definitivos e as provas de processos seletivos anteriores, conforme a disponibilidade de cada seleção.
+
+O gabarito preliminar pode mudar depois dos recursos; o resultado vale pelo gabarito definitivo. O agente não deve informar respostas de questões, conferir a nota da pessoa nem garantir que a prova de uma seleção específica esteja publicada. Para quem quer estudar, as provas anteriores dessa página são o material indicado.
+
+*Status: Base · Fonte: página Provas e Gabaritos do IFSC*
+
+**2.20 Quais documentos são necessários para fazer a inscrição?**
+
+Na inscrição on-line, o candidato informa o CPF e o documento de identidade: RG ou Carteira de Identidade Nacional (CIN). Além disso, conforme o caso:
+
+- Isenção da taxa de inscrição, quando o edital prever: informações ou comprovantes de inscrição no CadÚnico ou de baixa renda, de duas doações de sangue, ou de matrícula no Programa Partiu IF, conforme os critérios do edital.
+- Atendimento diferenciado na prova: formulário preenchido, documento de identificação com foto e, quando exigido, comprovante ou laudo médico ou especializado.
+
+O agente não deve afirmar que a pessoa tem direito à isenção ou ao atendimento diferenciado, nem informar prazos de solicitação: critérios e prazos estão no edital.
+
+*Status: Base · Fonte: FAQ Quero Estudar no IFSC · Confirmar no edital*
+
+**2.21 O que levar no dia da prova?**
+
+- Documento oficial de identificação com foto, físico ou digital, desde que aceito pelo edital. Exemplos: RG, CIN, CNH, passaporte, Carteira de Trabalho, certificado de reservista e documentos digitais em aplicativos oficiais.
+- Caneta esferográfica de tinta azul ou preta. Alguns editais exigem caneta de corpo transparente.
+
+Vale só para seleções com prova. A lista exata de documentos aceitos, o horário de abertura dos portões e os objetos proibidos estão no edital e no cartão de inscrição, e o agente não deve presumi-los.
+
+*Status: Base · Fonte: FAQ Quero Estudar no IFSC · Confirmar no edital*
+
+**2.22 Quais documentos são pedidos na matrícula depois da aprovação?**
+
+A lista final é definida pelo edital e pela chamada de matrícula de cada seleção. Em geral, podem ser pedidos:
+
+- Foto 3x4.
+- Documento oficial de identificação com foto.
+- Comprovante de vacinação contra rubéola, quando exigido.
+- Título de eleitor e comprovante de quitação eleitoral, quando aplicáveis.
+- Comprovante de quitação com o serviço militar, conforme a idade e a exigência do edital.
+- Declaração ou documentação complementar para candidatos menores de idade.
+- Comprovante de conclusão da escolaridade exigida pelo curso: ensino fundamental para os técnicos integrados e ensino médio para os cursos superiores (veja 2.7).
+- Autodeclarações e documentos comprobatórios para quem concorre por cotas.
+- Documentos adicionais específicos do curso ou da modalidade de ingresso.
+
+Quem não apresentar a documentação exigida no prazo pode perder a vaga, por isso o candidato deve conferir a lista no edital antes do dia da matrícula. Dúvidas sobre matrícula ficam com o Registro Acadêmico, no Bloco A (veja 2.4).
+
+*Status: Base · Fonte: FAQ Quero Estudar no IFSC · Setor: Registro Acadêmico · Confirmar no edital*
 
 ## 3. Estrutura e localização
 
@@ -842,7 +910,38 @@ A entrevista menciona uma regra anterior que restringia mochilas, mas informa qu
 
 ## 7. Tecnologia e informática
 
-A base ainda registra pouco sobre tecnologia: laboratórios, SIGAA e Minha Biblioteca já estão respondidos em outras seções, enquanto Wi-Fi, suporte técnico e acessos não têm resposta. Para não repetir texto, a tabela aponta onde cada tema está.
+Wi-Fi, laboratórios fora do horário de aula e suporte técnico estão nas perguntas 7.1 a 7.3. Os demais temas de tecnologia já respondidos em outras seções estão na tabela.
+
+**7.1 O câmpus tem Wi-Fi? Qual é a rede e a senha?**
+
+Sim. O câmpus tem Wi-Fi gratuito para estudantes e visitantes.
+
+- Rede: IFSC
+- Senha: campuschapeco
+
+Se o Wi-Fi não funcionar, a pessoa deve procurar o suporte técnico de informática (7.3).
+
+*Status: Base · Setor: Suporte de TI*
+
+**7.2 Posso usar os laboratórios fora do horário de aula?**
+
+Sim, o uso é permitido. As salas ficam trancadas, então o estudante deve procurar um servidor do IFSC para abrir o laboratório.
+
+*Status: Base*
+
+**7.3 Como pedir suporte técnico de informática?**
+
+O suporte de TI do câmpus atende por:
+
+- E-mail para abrir solicitações: suporte.ti.cco@ifsc.edu.br
+- Telefone e WhatsApp: (49) 3313-1322
+- Outro telefone: (49) 3313-1323
+
+Horário de atendimento: segunda a sexta, das 8h às 12h, das 13h às 17h e das 18h às 22h. O coordenador do setor é Saulo Bazzi Oberderfer.
+
+O suporte atende problemas como Wi-Fi que não conecta e computador com defeito. Para senha do SIGAA ou de outros sistemas, a base ainda não tem o procedimento (seção 13); o suporte de TI é o primeiro contato.
+
+*Status: Base · Setor: Suporte de TI*
 
 | Tema | Situação | Onde |
 | --- | --- | --- |
@@ -851,11 +950,7 @@ A base ainda registra pouco sobre tecnologia: laboratórios, SIGAA e Minha Bibli
 | Acesso à Minha Biblioteca pelo SIGAA | Respondido | 6.12 |
 | Computadores da Biblioteca | Respondido | 6.14 |
 | Notebook próprio e software em computadores institucionais | Respondido | 6.17 |
-| Wi-Fi para estudantes e visitantes, e o que fazer quando não funciona | Sem resposta | Seção 13 |
-| Quem pode usar os laboratórios e se é preciso autorização fora das aulas | Sem resposta | Seção 13 |
-| Computadores livres para estudantes e o que fazer em caso de defeito | Sem resposta | Seção 13 |
-| Suporte técnico de informática e como solicitá-lo | Sem resposta | Seção 13 |
-| Outros sistemas institucionais, acessos e senha esquecida | Sem resposta | Seção 13 |
+| Outros sistemas institucionais e senha esquecida | Sem resposta | Seção 13 |
 | Projetores e equipamentos multimídia nas salas | Sem resposta | Seção 13 |
 
 ## 8. Vida acadêmica
@@ -866,9 +961,9 @@ Faltas, frequência, transferência e cancelamento passam pelo Registro Acadêmi
 
 **8.1 Como consultar o calendário acadêmico?**
 
-O calendário acadêmico pode ser consultado no site oficial do IFSC Câmpus Chapecó. Para datas específicas, o estudante deve verificar a versão vigente do calendário.
+Na página do calendário acadêmico do câmpus: https://www.ifsc.edu.br/web/campus-chapeco/calendario-academico. O agente não deve informar datas de memória; deve indicar a página, que traz a versão vigente.
 
-*Status: Relato*
+*Status: Base*
 
 **8.2 Onde são divulgados avisos importantes e alterações de horários?**
 
@@ -880,7 +975,7 @@ Os principais canais são os grupos de comunicação das turmas e o SIGAA. O Ins
 
 **8.3 Como justificar uma falta?**
 
-O estudante deve encaminhar o atestado médico ou a documentação pertinente ao Registro Acadêmico. Mesmo sem atestado médico, uma declaração relacionada ao atendimento ou compromisso pode ser encaminhada para análise. O envio da declaração não garante automaticamente o abono da falta nem o direito de realizar avaliações ou atividades perdidas: a aceitação depende das regras institucionais e da natureza da situação.
+O estudante deve encaminhar o atestado médico ou a documentação pertinente ao Registro Acadêmico, pelo e-mail ra.cco@ifsc.edu.br. Mesmo sem atestado médico, uma declaração relacionada ao atendimento ou compromisso pode ser encaminhada para análise. O envio da declaração não garante automaticamente o abono da falta nem o direito de realizar avaliações ou atividades perdidas: a aceitação depende das regras institucionais e da natureza da situação.
 
 *Status: Relato · Setor: Registro Acadêmico*
 
@@ -942,6 +1037,14 @@ Para menores de idade, a entrevista diferencia o cancelamento da transferência 
 
 *Status: Pendente · Setor: Registro Acadêmico*
 
+### Documentos acadêmicos
+
+**8.13 Como emitir o atestado de matrícula?**
+
+Pelo SIGAA: o estudante entra com login e senha, clica em Ensino, no canto superior esquerdo, e depois em Atestado de Matrícula. O documento é gerado pelo próprio sistema, sem precisar ir ao Registro Acadêmico.
+
+*Status: Base*
+
 ## 9. Assistência estudantil e alimentação escolar
 
 Da assistência estudantil, a base tem respostas apenas sobre alimentação escolar; auxílios, editais e apoio psicológico ou social aguardam entrevista (seção 13). Para dúvidas sobre alimentação, o DAE é o primeiro contato.
@@ -983,7 +1086,124 @@ O estudante deve procurar o DAE ou o setor responsável pela assistência estuda
 
 ## 10. Professores, coordenações e direção
 
-A base informa onde ficam as salas de professores e a quem recorrer em dificuldades com disciplinas; contato de docentes, coordenação de curso e direção ainda não têm resposta. A tabela aponta onde cada tema está.
+Direção, coordenações e e-mails dos professores estão nas perguntas 10.1 a 10.4. São dados de 30/11/2026: cargos e coordenações mudam a cada gestão, então o agente deve indicar o site do câmpus quando a pessoa precisar confirmar quem ocupa o cargo hoje.
+
+**10.1 Quem faz parte da direção do câmpus?**
+
+- Diretor-geral: Giovani Ropelato, direcao.chapeco@ifsc.edu.br
+- Diretor de Ensino, Pesquisa e Extensão: Jacson Rodrigo Dreher, depe.chapeco@ifsc.edu.br
+- Chefe do Departamento de Administração: Eliandro Luiz Minski, dam.chapeco@ifsc.edu.br
+- Chefe do Departamento de Assuntos Estudantis (DAE): Eudes T. Nadal Mulinari; o setor usa o e-mail dae.chapeco@ifsc.edu.br
+
+*Status: Base*
+
+**10.2 Quem são os coordenadores dos cursos e como falar com eles?**
+
+Cursos superiores:
+- Engenharia de Controle e Automação: Rodrigo Szpak, superior.chapeco@ifsc.edu.br
+- Tecnologia em Fabricação Mecânica: Claudio Abilio da Silveira, tecnologo.fabmecanica.cco@ifsc.edu.br
+
+Cursos técnicos integrados ao ensino médio:
+- Desenvolvimento de Sistemas, antigo Técnico em Informática: Fábiner de Melo Fugali, medio.chapeco@ifsc.edu.br
+- Sistemas de Energia Renovável: Fabio Machado da Silva, energiarenovavel.tec.cco@ifsc.edu.br
+
+Cursos técnicos subsequentes e PROEJA:
+- Eletroeletrônica: Ricardo Luiz Roman, eletro.chapeco@ifsc.edu.br
+- Mecânica: Mauricio Daniel Marczal, mecanica.chapeco@ifsc.edu.br
+- Segurança do Trabalho: Aline Maria Cenci, tst.chapeco@ifsc.edu.br
+- Eletromecânica, PROEJA: Keli Vanessa Salvador Damin, eletromecanica.chapeco@ifsc.edu.br
+
+Para assuntos do curso, o agente deve indicar o e-mail da coordenação, não o e-mail pessoal do coordenador. A localização das coordenações não consta na base.
+
+*Status: Base · Setor: Coordenação do curso*
+
+**10.3 Quando os professores atendem os estudantes fora da aula?**
+
+Cada professor reserva horários de atendimento extraclasse para tirar dúvidas e orientar os estudantes. A agenda de todos os professores e monitores de ensino está em: https://www.ifsc.edu.br/web/campus-chapeco/horario-atendimento-extraclasse. Esse é o caminho para o atendimento individual com um professor.
+
+*Status: Base*
+
+**10.4 Qual é o e-mail de um professor?**
+
+Os professores usam e-mail institucional do IFSC. O agente deve passar apenas o e-mail do professor que a pessoa pediu, nunca a lista inteira.
+
+| Professor(a) | E-mail institucional |
+| --- | --- |
+| Adan Kvitschal | adan.kvitschal@ifsc.edu.br |
+| Alencar Migliavacca | alencar@ifsc.edu.br |
+| Alexandre Dalla Rosa | alexandredr@ifsc.edu.br |
+| Alexandre Grando | alexandre.grando@ifsc.edu.br |
+| Alice Ribeiro Dionizio | alice.dionizio@ifsc.edu.br |
+| Aline Maria Cenci | aline.cenci@ifsc.edu.br |
+| Aluísio Gomes Lessa | aluisio.lessa@ifsc.edu.br |
+| Ana Claudia Lausmann | ana.lausmann@ifsc.edu.br |
+| Anderson Martins da Silva | anderson.silva@ifsc.edu.br |
+| Angela Silva | angela.silva@ifsc.edu.br |
+| Bruno Leonardo Alves da Silva | brunosilva@ifsc.edu.br |
+| Carise Elisane Schmidt | carise.schmidt@ifsc.edu.br |
+| Claudio Abilio da Silveira | claudio.silveira@ifsc.edu.br |
+| Cleide Silva do Nascimento | cleide.nascimento@ifsc.edu.br |
+| Cristian Adolfo Alvez | cristian.alvez@ifsc.edu.br |
+| Cristiane Benelli | cristiane.benelli@ifsc.edu.br |
+| Cristiano Venturi | cristiano.venturi@ifsc.edu.br |
+| Decio Leandro Chiodi | decio@ifsc.edu.br |
+| Eder Ferrari | eder.ferrari@ifsc.edu.br |
+| Eliara Solange Muller | eliara.muller@ifsc.edu.br |
+| Emy Francielli Lunardi | emy.lunardi@ifsc.edu.br |
+| Erica da Silva Martins Valduga | erica.valduga@ifsc.edu.br |
+| Fabiner de Melo Fugali | fabiner.fugali@ifsc.edu.br |
+| Fabio Machado da Silva | fabio.machado@ifsc.edu.br |
+| Fernando Rossetto Gallego Campos | fernando.campos@ifsc.edu.br |
+| Flavio Fernandes | flavio.fernandes@ifsc.edu.br |
+| Gerson Witte | gerson.witte@ifsc.edu.br |
+| Gesiliane Aparecida Lima Kreve | gesiliane.kreve@ifsc.edu.br |
+| Giovani Ropelato | giovani.ropelato@ifsc.edu.br |
+| Graciela Aparecida Pelegrini | graciela@ifsc.edu.br |
+| Grazielli Vassoler Rutz | grazielli.vassoler@ifsc.edu.br |
+| Guilherme de Santana Weizenmann | guilherme.weizenmann@ifsc.edu.br |
+| Ilca Maria Ferrari Ghiggi | ilca@ifsc.edu.br |
+| Jackson Furtuoso da Silva | jackson.furtuoso@ifsc.edu.br |
+| Jackson Meires Dantas Canuto | jackson.meires@ifsc.edu.br |
+| Jacson Rodrigo Dreher | jacson@ifsc.edu.br |
+| Janaína Corá | janaina.cora@ifsc.edu.br |
+| Janilson Loterio | janilson.loterio@ifsc.edu.br |
+| Keli Vanessa Salvador Damin | keli.salvador@ifsc.edu.br |
+| Lara Popov Zambiasi Bazzi Oberderfer | lara.popov@ifsc.edu.br |
+| Leandro Chies | leandro.chies@ifsc.edu.br |
+| Leonardo Drews Montibeller | leonardo.drews@ifsc.edu.br |
+| Liane Beatriz Gerhardt | liane@ifsc.edu.br |
+| Luciane Cechin Mario | luciane.mario@ifsc.edu.br |
+| Luiz Henrique Tonon Schmidt | luiz.schmidt@ifsc.edu.br |
+| Maicon Felipe Malacarne | maicon.felipe@ifsc.edu.br |
+| Marcos Aurelio Pedroso | mpedroso@ifsc.edu.br |
+| Marcos Euzebio Maciel | marcos.maciel@ifsc.edu.br |
+| Marcos Virgilio da Costa | marcos.virgilio@ifsc.edu.br |
+| Marina Geremia | marina.geremia@ifsc.edu.br |
+| Maristella Leticia Selli | maristella.selli@ifsc.edu.br |
+| Marluse Castro Maciel | marluse.maciel@ifsc.edu.br |
+| Mateus Marcon Simionato | mateus.simionato@ifsc.edu.br |
+| Mauricio Daniel Marczal | mauricio.marczal@ifsc.edu.br |
+| Mauro Ceretta Moreira | mcmoreira@ifsc.edu.br |
+| Maycon Fritzen | maycon.fritzen@ifsc.edu.br |
+| Melissa Gallego Campos Bettoni | mebettoni@ifsc.edu.br |
+| Michele Benetti Leite | michele.leite@ifsc.edu.br |
+| Miguel Debarba | miguel.debarba@ifsc.edu.br |
+| Odilon da Fonseca Junior | odilon.fonseca@ifsc.edu.br |
+| Paulo Jose Furtado | paulo.furtado@ifsc.edu.br |
+| Pedro Henrique Nascimento Vieira | pedro.henrique@ifsc.edu.br |
+| Rafael Silva Pippi | pippi@ifsc.edu.br |
+| Raphael Basilio Pires Nonato | raphael.basilio@ifsc.edu.br |
+| Renato Luis Bergamo | renatobergamo@ifsc.edu.br |
+| Ricardo Luiz Roman | ricardo.roman@ifsc.edu.br |
+| Roberta Cajaseiras de Carvalho | roberta.cajaseiras@ifsc.edu.br |
+| Roberta Pasqualli | roberta.pasqualli@ifsc.edu.br |
+| Rodrigo Szpak | rodrigo.szpak@ifsc.edu.br |
+| Sandra Aparecida Antonini Agne | agne@ifsc.edu.br |
+| Savio Alencar Maciel | savio.maciel@ifsc.edu.br |
+| Vinicius Berndsen Peccin | vinicius.peccin@ifsc.edu.br |
+| Vinicius Goncalves Deon | vinicius.deon@ifsc.edu.br |
+
+*Status: Base*
 
 | Tema | Situação | Onde |
 | --- | --- | --- |
@@ -991,23 +1211,25 @@ A base informa onde ficam as salas de professores e a quem recorrer em dificulda
 | Dificuldades em disciplina ou notas: falar primeiro com o professor | Respondido | 8.5 |
 | Recuperação de disciplina e recuperação de estudos | Respondido | 8.6 e 8.7 |
 | Transferência interna: o processo é aberto pelo coordenador do curso | Respondido | 8.9 |
-| Contato e horário de atendimento dos professores; atendimento individual | Sem resposta | Seção 13 |
-| Quem coordena cada curso, onde fica a coordenação e como contatá-la | Sem resposta | Seção 13 |
-| Direção do câmpus e coordenação de ensino: responsáveis e localização | Sem resposta | Seção 13 |
+| Localização das coordenações e da direção | Sem resposta | Seção 13 |
 
 ## 11. Eventos, pesquisa, extensão e intercâmbio
 
-Eventos e oportunidades são divulgados de forma descentralizada, por Instagram, site, grupos de turma e editais. O agente deve levar o estudante à fonte oficial vigente e não presumir que haja vagas ou editais abertos.
+Eventos futuros ficam no calendário de eventos do câmpus; oportunidades são divulgadas por site, grupos de turma e editais. O agente deve levar o estudante à fonte oficial vigente e não presumir que haja vagas ou editais abertos.
 
 ### Eventos
 
 **11.1 Como saber quais eventos estão acontecendo e onde consultar a programação futura?**
 
-O estudante deve acompanhar o Instagram oficial do IFSC Câmpus Chapecó, o site do câmpus e os canais de comunicação da instituição. Alguns eventos também são divulgados em grupos de WhatsApp das turmas ou áreas. Nem todos os eventos são divulgados com antecedência em um único canal, e a entrevista não confirma um calendário centralizado. Se não encontrar a programação, o estudante deve procurar o setor responsável pela atividade.
+A programação futura de eventos do câmpus está no calendário de eventos: https://www.ifsc.edu.br/web/campus-chapeco/calendario-de-eventos. Alguns eventos também são divulgados no Instagram oficial do câmpus e nos grupos de WhatsApp das turmas.
 
-Observação para o agente: não afirmar que o site possui uma agenda completa de eventos. Muitas notícias são publicadas durante a realização das atividades, e a divulgação varia entre áreas e cursos.
+*Status: Base*
 
-*Status: Relato*
+**11.10 Como organizar um evento no câmpus?**
+
+O estudante deve procurar o DAE, no Bloco A, que orienta sobre como prosseguir. A reserva de espaços ainda não consta na base (seção 13).
+
+*Status: Base · Setor: DAE*
 
 **11.2 Como sugerir melhorias na divulgação dos eventos?**
 
@@ -1019,11 +1241,38 @@ A sugestão pode ser encaminhada ao setor responsável pela comunicação instit
 
 **11.3 Onde encontrar oportunidades de pesquisa, extensão e atividades extracurriculares?**
 
-O estudante deve consultar o site oficial do IFSC Câmpus Chapecó e acompanhar os editais publicados pela instituição. As oportunidades, os requisitos, os prazos e os procedimentos de participação dependem de cada edital, e é preciso ler o documento correspondente para verificar as condições de inscrição.
+Os projetos de pesquisa do câmpus estão em: https://www.ifsc.edu.br/web/campus-chapeco/projetos-de-pesquisa.
 
-Esta resposta também atende a estas perguntas: como participar de projetos de extensão; como participar de projetos de pesquisa; como participar de atividades extracurriculares; onde encontrar oportunidades para estudantes.
+Para entrar em um projeto de pesquisa:
+1. Procurar professores que trabalham com assuntos do seu interesse.
+2. Perguntar se eles têm projetos de pesquisa em andamento.
+3. Demonstrar interesse em participar como voluntário ou bolsista.
+4. Acompanhar os editais de iniciação científica.
+5. Se aprovado, o estudante passa a integrar a equipe do projeto.
 
-*Status: Relato*
+Os requisitos, prazos e bolsas dependem de cada edital. O agente não deve presumir que haja vaga ou edital aberto. Para projetos de extensão, o caminho é o mesmo: falar com os professores e acompanhar os editais.
+
+Esta resposta também atende a estas perguntas: como participar de projetos de extensão; como participar de projetos de pesquisa; onde encontrar oportunidades para estudantes.
+
+*Status: Base*
+
+**11.11 Quais atividades extracurriculares o câmpus oferece?**
+
+Bolsas e programas:
+- Programa de bolsas para bandas: apoio a estudantes que participam de grupos musicais do câmpus.
+- Bolsas de monitoria: estudantes podem atuar como monitores e ajudar colegas nas disciplinas.
+- Atendimento de monitoria: os estudantes podem procurar os monitores para tirar dúvidas e reforçar o conteúdo; a agenda está na pergunta 10.3.
+- Bolsas de estágio no câmpus: estágio remunerado na própria instituição.
+
+Esportes, com equipes e treinos regulares: basquete, futsal, handebol, vôlei e atletismo.
+
+Atividades culturais: clube de leitura, com encontros para ler e discutir livros.
+
+Apoio acadêmico: horários de atendimento extraclasse dos professores (10.3).
+
+A oferta de bolsas depende de edital e de recursos de cada período; o agente não deve garantir vaga ou bolsa. Horários de treino e local das atividades não constam na base.
+
+*Status: Base*
 
 ### Intercâmbio
 
@@ -1069,31 +1318,33 @@ Perguntas sobre a existência de projetos de pesquisa e extensão, a participaç
 
 ## 12. Contatos e canais oficiais
 
-O DAE, o Registro Acadêmico e a Biblioteca ficam no Bloco A; telefones, WhatsApp e e-mails de cada setor ainda precisam ser incluídos na base.
+O DAE, o Registro Acadêmico e a Biblioteca ficam no Bloco A. Os contatos conhecidos de cada setor estão na tabela 12.1, e o telefone geral do câmpus na 12.2.
 
 **12.1 Quais são os principais setores que os usuários podem procurar?**
 
-| Setor | Quando procurar | Onde |
-| --- | --- | --- |
-| DAE | Atendimento geral aos estudantes, horários de aula, alimentação escolar, orientação sobre acessibilidade, visitantes perdidos | Bloco A |
-| Registro Acadêmico (RA) | Matrícula, registros acadêmicos, faltas e frequência, aproveitamento de estudos, trancamento e cancelamento | Bloco A |
-| Biblioteca | Acervo, empréstimos, Minha Biblioteca, doações | Bloco A |
-| Núcleo de Acessibilidade Educacional (NAE) | Questões de acessibilidade | Não informado |
-| Coordenadoria de Relações Externas | Visitas de escolas e turmas, sugestões sobre a divulgação de eventos | Não informado |
-| Coordenação de curso | Transferência interna e orientações sobre disciplinas no intercâmbio | Não informado |
-| Guarita | Entrada e orientação a visitantes | Entrada principal |
+| Setor | Quando procurar | Onde | Contato |
+| --- | --- | --- | --- |
+| DAE | Atendimento geral aos estudantes, horários de aula, alimentação escolar, orientação sobre acessibilidade, organização de eventos, visitantes perdidos | Bloco A | dae.chapeco@ifsc.edu.br |
+| Registro Acadêmico (RA) | Matrícula, registros acadêmicos, faltas, atestados médicos, aproveitamento de estudos, trancamento e cancelamento | Bloco A | ra.cco@ifsc.edu.br |
+| Biblioteca | Acervo, empréstimos, Minha Biblioteca, doações | Bloco A | Não informado |
+| Suporte de TI | Wi-Fi, computadores com defeito, problemas de informática | Não informado | suporte.ti.cco@ifsc.edu.br; (49) 3313-1322, também WhatsApp; (49) 3313-1323 |
+| Núcleo de Acessibilidade Educacional (NAE) | Questões de acessibilidade | Não informado | Não informado |
+| Coordenadoria de Relações Externas | Visitas de escolas e turmas, sugestões sobre a divulgação de eventos | Não informado | Não informado |
+| Coordenação de curso | Assuntos do curso, transferência interna e disciplinas no intercâmbio | Não informado | Veja 10.2 |
+| Direção | Assuntos institucionais | Não informado | Veja 10.1 |
+| Guarita | Entrada e orientação a visitantes | Entrada principal | Não informado |
 
 *Status: Base*
 
 **12.2 Quais são os canais oficiais de contato do IFSC Câmpus Chapecó?**
 
-O câmpus disponibiliza atendimento por telefone, WhatsApp e e-mail, incluindo contatos específicos para diferentes setores. Os números e os endereços de e-mail não constam na base e precisam ser incluídos (seção 13).
+Contato geral do câmpus: telefone (49) 3313-1240. Endereço: Av. Nereu Ramos, 3450D, bairro Seminário, Chapecó/SC. Os e-mails dos setores estão na tabela 12.1, os da direção e das coordenações em 10.1 e 10.2, e os dos professores em 10.4.
 
-*Status: Pendente*
+*Status: Base*
 
 ## 13. Pendências e perguntas sem resposta
 
-Há 14 itens a validar com os setores e 65 perguntas da lista original ainda sem resposta, concentradas em estrutura física, tecnologia, assistência estudantil e contatos de professores e coordenações.
+Há itens a validar com os setores e perguntas da lista original ainda sem resposta, concentradas em estrutura física e assistência estudantil. Tecnologia, contatos de professores e coordenações foram respondidos na atualização de 30/11/2026.
 
 ### Pendências de validação
 
@@ -1108,21 +1359,24 @@ As duas listas de pendências do documento anterior foram reunidas aqui, com a p
 | Faltas e recuperação | Regras atuais de abono de faltas e de recuperação de avaliações | 8.3, 8.6, 8.7 |
 | Aproveitamento e trancamento | Procedimentos, requisitos e prazos | 8.8, 8.10 |
 | Cancelamento e transferência | Procedimentos e requisitos, sobretudo para menores de idade | 8.9, 8.11, 8.12 |
-| Eventos | URL do Instagram oficial e existência de calendário centralizado | 11.1 |
-| Pesquisa e extensão | Página oficial onde os editais do câmpus são publicados | 11.3 |
+| Eventos | URL do Instagram oficial | 11.1 |
+| Extensão | Página onde ficam os projetos e editais de extensão, já que a página informada é a de pesquisa | 11.3 |
 | Intercâmbio | Nome oficial do programa, página de internacionalização, periodicidade atual e critérios de elegibilidade | 11.4 a 11.6, 11.9 |
 | Intercâmbio | Regras formais de validação de disciplinas, avaliações e registro de faltas | 11.7, 11.8 |
 | Alimentação escolar | Setor responsável, critérios de acesso, horários e oferta atual | 9.1 a 9.5 |
 | Lanches fora do turno | Condições para estudantes em provas, reforço ou outras atividades | 9.3 |
-| Contatos | Telefones, WhatsApp e e-mails de cada setor | 12.2 |
+| Contatos | Telefones e e-mails da Biblioteca, do NAE e da Coordenadoria de Relações Externas; telefones do DAE e do RA | 12.1 |
+| Contatos e cargos | Direção, coordenações e lista de professores mudam com o tempo; revisar a cada semestre | 10.1, 10.2, 10.4 |
+| Wi-Fi | Confirmar que a senha continua válida a cada semestre | 7.1 |
+| Processo seletivo | Conferir os documentos de inscrição, prova e matrícula com o edital vigente, em especial a regra de perda de vaga por falta de documento, que vem da prática geral de matrícula e deve ser confirmada | 2.20 a 2.22 |
 
 **Lacunas encontradas nesta revisão**
 
 - Banheiro acessível no Bloco A, onde ficam DAE, Registro Acadêmico e Biblioteca: a base lista banheiros acessíveis apenas nos blocos B a F (5.3).
 - Quais entradas são acessíveis: a resposta atual é genérica (5.1).
 - Acesso de visitantes: o endereço é na Avenida Nereu Ramos, mas a guarita fica no acesso pela Rua Canários da Terra; confirmar o que informar a quem chega (1.1, 1.3).
-- Modalidade de cada curso: informada para seis cursos (2.1); faltam Segurança do Trabalho e as especializações.
-- Localização do NAE, da Coordenadoria de Relações Externas e das coordenações de curso (12.1).
+- Modalidade de cada curso (2.1): faltam as especializações.
+- Localização do NAE, da Coordenadoria de Relações Externas, do suporte de TI, da direção e das coordenações de curso (12.1).
 
 **Pendências da grade curricular**
 
@@ -1138,13 +1392,13 @@ As duas listas de pendências do documento anterior foram reunidas aqui, com a p
 
 ### Perguntas sem resposta
 
-Números entre parênteses são os da lista original de 100 perguntas. As demais perguntas dessa lista já estão respondidas nas seções 3, 6, 8, 9 e 11.
+Números entre parênteses são os da lista original de 100 perguntas. As demais perguntas dessa lista já estão respondidas nas seções 2, 3, 6, 7, 8, 9, 10 e 11.
 
 | Tema | Perguntas |
 | --- | --- |
 | Estrutura do câmpus | Ambientes de cada bloco (1 a 6, respondida em parte na tabela da seção 3); andares por bloco (7); mapa físico (8); banheiros de uso geral (9); bebedouros (10); espaços de convivência (11); áreas de descanso (12); áreas externas de convivência (13); quadra esportiva (14); academia (15); serviços da cantina (18); máquinas de venda automática (19); espaços para reuniões de estudantes (20) |
-| Tecnologia | Wi-Fi para estudantes (36, 37) e para visitantes (38); quem pode usar os laboratórios (40); autorização fora das aulas (41); computadores livres (42); defeito em computador (43); Wi-Fi sem funcionar (44); suporte técnico e como solicitá-lo (45, 46); outros sistemas institucionais, acessos e senha esquecida (47 a 49); projetores e multimídia (50) |
-| Vida acadêmica | Início e término das aulas (52, 53); como saber a sala de uma aula (54); troca de sala (55); emissão de documentos (66); atestado de matrícula (67); histórico escolar (68); acompanhar uma solicitação (69) |
+| Tecnologia | Computadores livres fora da Biblioteca (42); outros sistemas institucionais, acessos e senha esquecida (47 a 49); projetores e multimídia (50) |
+| Vida acadêmica | Troca de sala (55); emissão de outros documentos (66); histórico escolar (68); acompanhar uma solicitação (69) |
 | Assistência estudantil | Tipos de assistência (71); quem pode solicitar (72); como solicitar (73); editais (74); quem tira dúvidas sobre auxílios (75, respondida só para alimentação); apoio financeiro (77); permanência (78); apoio psicológico ou social (79); dificuldades para permanecer no curso (80) |
-| Professores e setores | Contato dos professores (81); horários de atendimento (82); atendimento individual (83); coordenador de cada curso (84); onde fica a coordenação (85); como contatá-la (86); direção do câmpus (87, 88); coordenação de ensino (89, 90) |
-| Eventos e atividades | Participação de estudantes em eventos (93); como organizar um evento (94); como reservar um espaço (95); existência de projetos de extensão (96) e de pesquisa (97); atividades extracurriculares (99) |
+| Professores e setores | Onde fica a coordenação (85); onde fica a direção (88); coordenação de ensino, se for diferente da Direção de Ensino, Pesquisa e Extensão (89, 90) |
+| Eventos e atividades | Participação de estudantes em eventos (93); como reservar um espaço (95); projetos de extensão em andamento (96) |
